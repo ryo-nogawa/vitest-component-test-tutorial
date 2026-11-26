@@ -1,0 +1,49 @@
+# ===== 依存パッケージ =====
+node_modules/
+
+# ===== ビルド成果物 =====
+dist/
+build/
+*.tsbuildinfo
+
+# ===== テスト関連（Vitest / Playwright） =====
+coverage/
+__screenshots__/
+.vitest-attachments/
+test-results/
+playwright-report/
+blob-report/
+
+# ===== 環境変数・機密情報（漏洩防止） =====
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+*.secret
+.npmrc
+
+# ===== Claude Code のローカル設定 =====
+.claude/settings.local.json
+
+# ===== ログ =====
+logs/
+*.log
+npm-debug.log*
+
+# ===== キャッシュ =====
+.cache/
+.vite/
+.eslintcache
+
+# ===== OS / エディタ =====
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
